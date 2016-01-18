@@ -60,5 +60,20 @@ fsdir FILE -t
 
 Which will test the file and validate ir.
 
+**Additionally**: you can check the directory tree of the sandbox directory by adding the option `-d`.
+
 #### Apply sandbox
 
+After the sandbox directory is created, you can apply it to the system. The common way is first running the above command, and then, with the created sandbox, apply it using:
+
+```
+fsdir -a
+```
+
+If you are confident that the sandbox will be what you expect, you can do all at once:
+
+```
+fsdir -ra
+```
+
+Which will run everything and apply immediately. Take note that the apply method will delete the sandbox, if in any case you want to keep it, add the option `-k`.
