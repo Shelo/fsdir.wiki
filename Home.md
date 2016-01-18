@@ -58,7 +58,7 @@ Before running the sandbox you may want to know if your script is actually a val
 fsdir FILE -t
 ```
 
-Which will test the file and validate ir.
+Which will test the file and validate it.
 
 **Additionally**: you can check the directory tree of the sandbox directory by adding the option `-d`.
 
